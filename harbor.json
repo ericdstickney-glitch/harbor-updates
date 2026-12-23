@@ -1,0 +1,9 @@
+{
+  "versionName": "1.0.2",
+  "versionCode": 10002,
+  "apk": "https://github.com/ericdstickney-glitch/harbor-updates/releases/download/v1.0.2/harbor-1.0.2.apk",
+  "sha256": "2eff13aaf1c628c4301041b1b00f750da6a32447ec7496674ee241b967454ee4",
+  "notes": [
+    "Updates now come straight from the internet"
+  ]
+}
