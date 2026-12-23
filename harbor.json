@@ -1,9 +1,11 @@
 {
-  "versionName": "1.0.2",
-  "versionCode": 10002,
-  "apk": "https://github.com/ericdstickney-glitch/harbor-updates/releases/download/v1.0.2/harbor-1.0.2.apk",
-  "sha256": "2eff13aaf1c628c4301041b1b00f750da6a32447ec7496674ee241b967454ee4",
+  "versionName": "1.0.3",
+  "versionCode": 10003,
+  "apk": "https://github.com/ericdstickney-glitch/harbor-updates/releases/download/v1.0.3/harbor-1.0.3.apk",
+  "sha256": "7c2e43a524d319b66bc6bf1d3a6bee47d22469a0391eae2bea4d8483fd2d6f7d",
   "notes": [
-    "Updates now come straight from the internet"
+    "Real movies and shows on the home screen",
+    "Play opens the title inside the app",
+    "One-step box setup"
   ]
 }
