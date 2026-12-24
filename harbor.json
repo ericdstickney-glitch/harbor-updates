@@ -1,12 +1,14 @@
 {
-  "versionName": "1.0.3",
-  "versionCode": 10003,
-  "apk": "https://github.com/ericdstickney-glitch/harbor-updates/releases/download/v1.0.3/harbor-1.0.3.apk",
-  "sha256": "7c2e43a524d319b66bc6bf1d3a6bee47d22469a0391eae2bea4d8483fd2d6f7d",
+  "versionName": "1.0.4",
+  "versionCode": 10004,
+  "apk": "https://github.com/ericdstickney-glitch/harbor-updates/releases/download/v1.0.4/harbor-1.0.4.apk",
+  "sha256": "dbd60c78b1531676ce61a25b12df29f750e72aa6404df8b83620c24381dc8056",
   "notes": [
-    "Real movies and shows on the home screen",
-    "Play opens the title inside the app",
-    "One-step box setup"
+    "Hold the mic to ask for a show; set it up under AI helper",
+    "Home shows only what your apps have",
+    "The top pick is free or included when it can be",
+    "Mature titles ask for the parent PIN",
+    "Smaller updates, and Classic Cartoons removed"
   ],
   "voiceModel": {
     "url": "https://github.com/ericdstickney-glitch/harbor-updates/releases/download/voice-model/vosk-model-small-en-us-0.15.zip",
