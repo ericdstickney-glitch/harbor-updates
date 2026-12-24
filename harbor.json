@@ -7,5 +7,9 @@
     "Real movies and shows on the home screen",
     "Play opens the title inside the app",
     "One-step box setup"
-  ]
+  ],
+  "voiceModel": {
+    "url": "https://github.com/ericdstickney-glitch/harbor-updates/releases/download/voice-model/vosk-model-small-en-us-0.15.zip",
+    "sha256": "30f26242c4eb449f948e42cb302dd7a686cb29a3423a8367f99ff41780942498"
+  }
 }
