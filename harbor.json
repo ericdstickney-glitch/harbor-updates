@@ -1,14 +1,10 @@
 {
-  "versionName": "1.0.4",
-  "versionCode": 10004,
-  "apk": "https://github.com/ericdstickney-glitch/harbor-updates/releases/download/v1.0.4/harbor-1.0.4.apk",
-  "sha256": "dbd60c78b1531676ce61a25b12df29f750e72aa6404df8b83620c24381dc8056",
+  "versionName": "1.0.5",
+  "versionCode": 10005,
+  "apk": "https://github.com/ericdstickney-glitch/harbor-updates/releases/download/v1.0.5/harbor-1.0.5.apk",
+  "sha256": "262f679b4cbca5739b1aec25e57eac79f190a6de36d0104f678ffd8f66cb941b",
   "notes": [
-    "Hold the mic to ask for a show; set it up under AI helper",
-    "Home shows only what your apps have",
-    "The top pick is free or included when it can be",
-    "Mature titles ask for the parent PIN",
-    "Smaller updates, and Classic Cartoons removed"
+    "Christmas and New Year's looks (turn off in Settings \u203a Watching)"
   ],
   "voiceModel": {
     "url": "https://github.com/ericdstickney-glitch/harbor-updates/releases/download/voice-model/vosk-model-small-en-us-0.15.zip",
