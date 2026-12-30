@@ -1,10 +1,10 @@
 {
-  "versionName": "1.0.5",
-  "versionCode": 10005,
-  "apk": "https://github.com/ericdstickney-glitch/harbor-updates/releases/download/v1.0.5/harbor-1.0.5.apk",
-  "sha256": "262f679b4cbca5739b1aec25e57eac79f190a6de36d0104f678ffd8f66cb941b",
+  "versionName": "1.0.6",
+  "versionCode": 10006,
+  "apk": "https://github.com/ericdstickney-glitch/harbor-updates/releases/download/v1.0.6/harbor-1.0.6.apk",
+  "sha256": "0b614382fafdf859a9d50de2c6409e1f72eb95d27cd4b165c1582a570734dff3",
   "notes": [
-    "Christmas and New Year's looks (turn off in Settings \u203a Watching)"
+    "Harbor now fills the whole screen"
   ],
   "voiceModel": {
     "url": "https://github.com/ericdstickney-glitch/harbor-updates/releases/download/voice-model/vosk-model-small-en-us-0.15.zip",
