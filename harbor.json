@@ -1,10 +1,10 @@
 {
-  "versionName": "1.0.8",
-  "versionCode": 10008,
-  "apk": "https://github.com/ericdstickney-glitch/harbor-updates/releases/download/v1.0.8/harbor-1.0.8.apk",
-  "sha256": "a9e47dd65d02517a13f8531f27aad68c96d999bab2e5c1e9154b00491a432940",
+  "versionName": "1.0.9",
+  "versionCode": 10009,
+  "apk": "https://github.com/ericdstickney-glitch/harbor-updates/releases/download/v1.0.9/harbor-1.0.9.apk",
+  "sha256": "58d1f1cf36d9325e1e8e7014598b9c084f7879572a688c1095da68ac4c4208b6",
   "notes": [
-    "Apps open full screen, and Back returns to Harbor"
+    "Christmas decorations now come down on December 26"
   ],
   "voiceModel": {
     "url": "https://github.com/ericdstickney-glitch/harbor-updates/releases/download/voice-model/vosk-model-small-en-us-0.15.zip",
