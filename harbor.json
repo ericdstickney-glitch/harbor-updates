@@ -1,10 +1,10 @@
 {
-  "versionName": "1.0.11",
-  "versionCode": 10011,
-  "apk": "https://github.com/ericdstickney-glitch/harbor-updates/releases/download/v1.0.11/harbor-1.0.11.apk",
-  "sha256": "a5274eb84b92762d3f36431fa2d3c608d8298c292dd81681ad6ecc824224e209",
+  "versionName": "1.0.12",
+  "versionCode": 10012,
+  "apk": "https://github.com/ericdstickney-glitch/harbor-updates/releases/download/v1.0.12/harbor-1.0.12.apk",
+  "sha256": "7cd6979b3084da0a6e926c6c4fb96c793eac2e1c98f642591ae3110f6ccafca8",
   "notes": [
-    "The first poster is highlighted as soon as Home appears"
+    "Choosing a movie now opens that movie inside the app"
   ],
   "voiceModel": {
     "url": "https://github.com/ericdstickney-glitch/harbor-updates/releases/download/voice-model/vosk-model-small-en-us-0.15.zip",
