@@ -1,10 +1,10 @@
 {
-  "versionName": "1.0.7",
-  "versionCode": 10007,
-  "apk": "https://github.com/ericdstickney-glitch/harbor-updates/releases/download/v1.0.7/harbor-1.0.7.apk",
-  "sha256": "db2228ae613a29303eaaecf4202058c2163cbb5cfff0c9db8f6bb7b8776ea627",
+  "versionName": "1.0.8",
+  "versionCode": 10008,
+  "apk": "https://github.com/ericdstickney-glitch/harbor-updates/releases/download/v1.0.8/harbor-1.0.8.apk",
+  "sha256": "a9e47dd65d02517a13f8531f27aad68c96d999bab2e5c1e9154b00491a432940",
   "notes": [
-    "My Apps: Play Store, app search, and all your apps in one place"
+    "Apps open full screen, and Back returns to Harbor"
   ],
   "voiceModel": {
     "url": "https://github.com/ericdstickney-glitch/harbor-updates/releases/download/voice-model/vosk-model-small-en-us-0.15.zip",
